@@ -1,8 +1,5 @@
 # sparky-es-translation
 Spanish localization improvements for SparkyLinux tools
-# SparkyLinux Spanish Translation
-
-Spanish localization improvements for SparkyLinux tools.
 
 ## Goals
 
